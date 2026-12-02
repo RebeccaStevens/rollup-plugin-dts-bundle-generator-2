@@ -92,7 +92,7 @@
     "commitizen": "4.3.1",
     "cspell": "9.8.0",
     "cz-conventional-changelog": "3.3.0",
-    "dts-bundle-generator": "9.5.1",
+    "dts-bundle-generator": "10.0.0",
     "eslint": "9.39.5",
     "eslint-config-prettier": "10.1.1",
     "eslint-flat-config-utils": "3.0.0",
@@ -132,7 +132,7 @@
     "yaml-eslint-parser": "2.0.0"
   },
   "peerDependencies": {
-    "dts-bundle-generator": "^9.0.0"
+    "dts-bundle-generator": "^9.0.0 || ^10.0.0"
   },
   "packageManager": "pnpm@10.5.2"
 }
